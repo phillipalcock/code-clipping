@@ -1,6 +1,8 @@
 # Code Clipping
 
-This project helps you turn a source clip into a clear build brief for Claude Code. It does not edit the footage itself. You provide a clip and a goal; it diagnoses the material and writes the exact request you can then give Claude Code to connect to the video and make the edit.
+This project helps you turn any source clip into a clear build for Claude Code.
+
+Find more of my workflows at phillipalcock.substack.com! Workflows for Teachers and Creatives.
 
 ## How to use it
 
