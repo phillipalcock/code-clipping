@@ -1,27 +1,30 @@
 # Code Clipping
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 This project takes a source clip from inspection to a finished new export. It first diagnoses the material and gives you three practical edit ideas. You choose one or say `all ideas`, then it creates the chosen vertical edit automatically without touching the source file.
 
-## How to use it
-
-1. Install it as a Claude Code skill:
+## Installation
 
 ```bash
 git clone https://github.com/phillipalcock/code-clipping.git ~/.claude/skills/code-clipping
 ```
 
-2. Add the source clip to the project you are working in, or give Claude Code its exact file path.
-3. Ask Claude Code:
+## Usage
+
+1. Add the source clip to the project you are working in, or give Claude Code its exact file path.
+2. Ask Claude Code:
 
 ```text
 Read CLAUDE.md and the relevant steering files. Inspect [CLIP PATH].
 
 I need a [TikTok / Reels / Shorts] clip for [AUDIENCE OR CAMPAIGN].
 My goal is [views / follows / credibility / sales / campaign compliance].
+
 Inspect the clip. Give me three edit ideas with exact source ranges, hook text, caption treatment, and transition choices. Do not edit it yet.
 ```
 
-4. Choose a concept, then follow up with:
+3. Choose a concept, then follow up with:
 
 ```text
 Make option [1 / 2 / 3], or make all ideas. Keep the source file untouched and export new vertical MP4 files.
