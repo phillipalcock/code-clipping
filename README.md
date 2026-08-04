@@ -1,6 +1,6 @@
 # Code Clipping
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)
 
 This project takes a source clip from inspection to a finished new export. It first diagnoses the material and gives you three practical edit ideas. You choose one or say `all ideas`, then it creates the chosen vertical edit automatically without touching the source file.
 
